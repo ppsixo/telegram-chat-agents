@@ -1,0 +1,14 @@
+.DS_Store
+/agent
+/poses.csv
+/local/
+*.rgba
+*.jpeg
+*.jpg
+*.png
+*.mov
+*.mp4
+*.wav
+*.webp
+.env*
+node_modules/
